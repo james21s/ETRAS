@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[data-role="executive"]  { --r-accent:#7c3aed; --r-hover:#8b5cf6; --r-text:#6d28d9; --r-deep:#5b21b6; --r-soft:#f5f3ff; --r-border:#ddd6fe; --r-mid:#a78bfa; }
+[data-role="editor"]     { --r-accent:#2563eb; --r-hover:#3b82f6; --r-text:#1d4ed8; --r-deep:#1e40af; --r-soft:#eff6ff; --r-border:#bfdbfe; --r-mid:#60a5fa; }
+[data-role="reviewer"]   { --r-accent:#047857; --r-hover:#059669; --r-text:#047857; --r-deep:#065f46; --r-soft:#ecfdf5; --r-border:#a7f3d0; --r-mid:#34d399; }
+[data-role="author"]     { --r-accent:#b45309; --r-hover:#d97706; --r-text:#b45309; --r-deep:#92400e; --r-soft:#fffbeb; --r-border:#fde68a; --r-mid:#f59e0b; }
+[data-role="subscriber"] { --r-accent:#e11d48; --r-hover:#f43f5e; --r-text:#be123c; --r-deep:#9f1239; --r-soft:#fff1f2; --r-border:#fecdd3; --r-mid:#fb7185; }
+
+[data-role] .role-nav    { border-top: 4px solid var(--r-accent); }
+[data-role] .role-header { background: var(--r-soft); border-bottom: 1px solid var(--r-border); }
+[data-role] main .rounded-lg.shadow-sm { border-top: 3px solid var(--r-accent); }
+
+.role-pill {
+    display: inline-flex; align-items: center;
+    padding: 0.125rem 0.625rem; border-radius: 9999px;
+    font-size: 0.75rem; line-height: 1rem; font-weight: 600;
+    background: #f3f4f6; color: #4b5563; border: 1px solid #e5e7eb;
+}
+[data-role] .role-pill { background: var(--r-soft); color: var(--r-deep); border-color: var(--r-border); }
+
+[data-role] .bg-indigo-600            { background-color: var(--r-accent); }
+[data-role] .bg-indigo-500            { background-color: var(--r-hover); }
+[data-role] .hover\:bg-indigo-500:hover { background-color: var(--r-hover); }
+[data-role] .bg-indigo-50             { background-color: var(--r-soft); }
+[data-role] .bg-indigo-50.text-indigo-700,
+[data-role] .focus\:bg-indigo-100:focus,
+[data-role] .hover\:bg-indigo-100:hover { background-color: var(--r-border); }
+[data-role] .text-indigo-700,
+[data-role] .text-indigo-600          { color: var(--r-text); }
+[data-role] .focus\:text-indigo-800:focus { color: var(--r-deep); }
+[data-role] .border-indigo-400         { border-color: var(--r-mid); }
+[data-role] .focus\:border-indigo-700:focus,
+[data-role] .focus\:border-indigo-500:focus { border-color: var(--r-accent); }
+[data-role] .focus\:ring-indigo-500:focus { --tw-ring-color: var(--r-accent); }
+
+body { --r-accent:#4f46e5; --r-hover:#6366f1; --r-text:#4338ca; --r-deep:#3730a3; --r-soft:#eef2ff; --r-border:#c7d2fe; --r-mid:#818cf8; }
+
+body .bg-gray-800 { background-color: var(--r-accent); }
+body .hover\:bg-gray-700:hover,
+body .focus\:bg-gray-700:focus { background-color: var(--r-hover); }
+body .active\:bg-gray-900:active { background-color: var(--r-deep); }
+
+body button.bg-gray-800, body a.bg-gray-800,
+body button.bg-indigo-600, body a.bg-indigo-600 {
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
+    transition: background-color .15s ease, box-shadow .15s ease;
+}
+body button.bg-gray-800:hover, body a.bg-gray-800:hover,
+body button.bg-indigo-600:hover, body a.bg-indigo-600:hover {
+    background-color: var(--r-hover);
+    box-shadow: 0 2px 4px rgb(0 0 0 / 0.18);
+}
+body button.bg-gray-800:active, body a.bg-gray-800:active,
+body button.bg-indigo-600:active, body a.bg-indigo-600:active { background-color: var(--r-deep); }
+
+body button.bg-white.border-gray-300:hover {
+    background-color: var(--r-soft); border-color: var(--r-mid); color: var(--r-deep);
+}
+
+body button.text-red-600:hover, body a.text-red-600:hover { color: #991b1b; }
+body button.bg-red-600:active { background-color: #b91c1c; }
+
+body a.text-gray-600:hover, body a.hover\:text-gray-900:hover, body a.hover\:text-gray-700:hover,
+body a.text-gray-500.underline:hover, body a.text-gray-600.underline:hover,
+body button.text-gray-600:hover { color: var(--r-text); }
+body a.hover\:border-gray-300:hover { border-color: var(--r-border); }
+body a.underline, body button.underline { text-underline-offset: 2px; }
+body a.underline:hover, body button.underline:hover { text-decoration-thickness: 2px; }
+
+body a.block.hover\:bg-gray-100:hover, body a.block.focus\:bg-gray-100:focus,
+body a.block.hover\:bg-gray-50:hover,  body a.block.focus\:bg-gray-50:focus {
+    background-color: var(--r-soft); color: var(--r-deep);
+}
+
+body a:focus-visible, body button:focus-visible { outline: 2px solid var(--r-accent); outline-offset: 2px; }
+body button:disabled { opacity: .5; cursor: not-allowed; }
