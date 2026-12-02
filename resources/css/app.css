@@ -1,6 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+<<<<<<< HEAD
 
 [data-role="executive"]  { --r-accent:#7c3aed; --r-hover:#8b5cf6; --r-text:#6d28d9; --r-deep:#5b21b6; --r-soft:#f5f3ff; --r-border:#ddd6fe; --r-mid:#a78bfa; }
 [data-role="editor"]     { --r-accent:#2563eb; --r-hover:#3b82f6; --r-text:#1d4ed8; --r-deep:#1e40af; --r-soft:#eff6ff; --r-border:#bfdbfe; --r-mid:#60a5fa; }
@@ -77,3 +78,5 @@ body a.block.hover\:bg-gray-50:hover,  body a.block.focus\:bg-gray-50:focus {
 
 body a:focus-visible, body button:focus-visible { outline: 2px solid var(--r-accent); outline-offset: 2px; }
 body button:disabled { opacity: .5; cursor: not-allowed; }
+=======
+>>>>>>> 10512e358612a44576a5f325a7b49259e7b12f1c

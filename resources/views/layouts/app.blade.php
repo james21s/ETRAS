@@ -14,13 +14,21 @@
         <!-- Scripts -->
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
+<<<<<<< HEAD
     <body class="font-sans antialiased" @auth data-role="{{ auth()->user()->role->value }}" @endauth>
+=======
+    <body class="font-sans antialiased">
+>>>>>>> 10512e358612a44576a5f325a7b49259e7b12f1c
         <div class="min-h-screen bg-gray-100">
             @include('layouts.navigation')
 
             <!-- Page Heading -->
             @isset($header)
+<<<<<<< HEAD
                 <header class="role-header bg-white shadow">
+=======
+                <header class="bg-white shadow">
+>>>>>>> 10512e358612a44576a5f325a7b49259e7b12f1c
                     <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
                         {{ $header }}
                     </div>

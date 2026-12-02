@@ -8,8 +8,13 @@
     <link href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap" rel="stylesheet" />
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
+<<<<<<< HEAD
 <body class="font-sans antialiased bg-gray-50 text-gray-900" @auth data-role="{{ auth()->user()->role->value }}" @endauth>
     <header class="role-nav bg-white border-b border-gray-100">
+=======
+<body class="font-sans antialiased bg-gray-50 text-gray-900">
+    <header class="bg-white border-b border-gray-100">
+>>>>>>> 10512e358612a44576a5f325a7b49259e7b12f1c
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <a href="{{ route('catalog.index') }}" class="font-bold text-lg text-indigo-700">StandardsPress</a>
             <nav class="flex items-center gap-4 text-sm">
