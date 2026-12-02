@@ -1,8 +1,15 @@
 <x-public-layout title="Published Papers · StandardsPress">
-    <div class="mb-6">
-        <h1 class="text-2xl font-semibold">Published standards &amp; research</h1>
-        <p class="text-sm text-gray-600 mt-1">Search across technical sectors and committees. Papers are indexed under every sector they belong to.</p>
-    </div>
+    <section class="hero p-6 mb-6 flex flex-wrap items-center justify-between gap-4">
+        <div class="max-w-xl">
+            <h1 class="text-2xl font-semibold">Published standards &amp; research</h1>
+            <p class="text-sm text-gray-600 mt-1">Search across technical sectors and committees. Papers are indexed under every sector they belong to.</p>
+        </div>
+        <div class="flex gap-3">
+            <div class="stat-chip"><strong>{{ number_format($stats['papers']) }}</strong><span>Papers</span></div>
+            <div class="stat-chip"><strong>{{ $stats['sectors'] }}</strong><span>Sectors</span></div>
+            <div class="stat-chip"><strong>{{ $stats['committees'] }}</strong><span>Committees</span></div>
+        </div>
+    </section>
 
     <form method="GET" action="{{ route('catalog.index') }}" class="bg-white rounded-lg shadow-sm p-4 mb-6 grid gap-4 md:grid-cols-4">
         <div class="md:col-span-2">
@@ -38,7 +45,7 @@
 
     <div class="space-y-4">
         @forelse ($papers as $paper)
-            <article class="bg-white rounded-lg shadow-sm p-5">
+            <article class="paper-card bg-white rounded-lg shadow-sm p-5">
                 <div class="flex items-start justify-between gap-4">
                     <h2 class="text-lg font-semibold">
                         <a href="{{ route('catalog.show', $paper) }}" class="text-indigo-700 hover:underline">{{ $paper->title }}</a>

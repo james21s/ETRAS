@@ -2,11 +2,7 @@
     <x-slot name="header">
         <h2 class="font-semibold text-xl text-gray-800 leading-tight">
             Welcome, {{ auth()->user()->name }}
-<<<<<<< HEAD
             <span class="role-pill ms-2 align-middle">{{ auth()->user()->role->label() }}</span>
-=======
-            <span class="text-sm font-normal text-gray-500">({{ auth()->user()->role->label() }})</span>
->>>>>>> 10512e358612a44576a5f325a7b49259e7b12f1c
         </h2>
     </x-slot>
 

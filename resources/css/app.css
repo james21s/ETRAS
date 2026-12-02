@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ------------------------------------------------------------------
+   Role themes: every signed-in page sets data-role on <body>.
+   The existing indigo / gray-800 utility colours are re-mapped to the
+   role's accent so one set of views serves all five roles.
+   ------------------------------------------------------------------ */
 [data-role="executive"]  { --r-accent:#7c3aed; --r-hover:#8b5cf6; --r-text:#6d28d9; --r-deep:#5b21b6; --r-soft:#f5f3ff; --r-border:#ddd6fe; --r-mid:#a78bfa; }
 [data-role="editor"]     { --r-accent:#2563eb; --r-hover:#3b82f6; --r-text:#1d4ed8; --r-deep:#1e40af; --r-soft:#eff6ff; --r-border:#bfdbfe; --r-mid:#60a5fa; }
 [data-role="reviewer"]   { --r-accent:#047857; --r-hover:#059669; --r-text:#047857; --r-deep:#065f46; --r-soft:#ecfdf5; --r-border:#a7f3d0; --r-mid:#34d399; }
@@ -35,6 +40,7 @@
 [data-role] .focus\:border-indigo-500:focus { border-color: var(--r-accent); }
 [data-role] .focus\:ring-indigo-500:focus { --tw-ring-color: var(--r-accent); }
 
+/* Default (guest) palette = indigo */
 body { --r-accent:#4f46e5; --r-hover:#6366f1; --r-text:#4338ca; --r-deep:#3730a3; --r-soft:#eef2ff; --r-border:#c7d2fe; --r-mid:#818cf8; }
 
 body .bg-gray-800 { background-color: var(--r-accent); }
@@ -77,3 +83,26 @@ body a.block.hover\:bg-gray-50:hover,  body a.block.focus\:bg-gray-50:focus {
 
 body a:focus-visible, body button:focus-visible { outline: 2px solid var(--r-accent); outline-offset: 2px; }
 body button:disabled { opacity: .5; cursor: not-allowed; }
+
+/* ------------------------------------------------------------------
+   Extra polish
+   ------------------------------------------------------------------ */
+html { color-scheme: light; }
+
+.hero {
+    background: linear-gradient(135deg, var(--r-soft), #ffffff 70%);
+    border: 1px solid var(--r-border);
+    border-radius: 0.75rem;
+}
+.stat-chip {
+    background: #fff; border: 1px solid var(--r-border); border-radius: 0.5rem;
+    padding: 0.5rem 1rem; text-align: center; min-width: 6.5rem;
+}
+.stat-chip strong { display: block; font-size: 1.25rem; color: var(--r-deep); }
+.stat-chip span { font-size: 0.7rem; text-transform: uppercase; letter-spacing: .04em; color: #6b7280; }
+
+.paper-card { transition: box-shadow .15s ease, transform .15s ease; }
+.paper-card:hover { box-shadow: 0 6px 16px rgb(0 0 0 / 0.08); transform: translateY(-1px); }
+
+table thead th { white-space: nowrap; }
+table tbody tr:hover { background-color: var(--r-soft); }

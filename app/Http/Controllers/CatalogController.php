@@ -30,6 +30,11 @@ class CatalogController extends Controller
             'sectors' => Sector::orderBy('name')->get(),
             'committees' => Committee::orderBy('name')->get(),
             'selectedSectors' => $sectorSlugs,
+            'stats' => [
+                'papers' => Paper::published()->count(),
+                'sectors' => Sector::count(),
+                'committees' => Committee::count(),
+            ],
         ]);
     }
 

@@ -3,9 +3,10 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="color-scheme" content="light">
         <meta name="csrf-token" content="{{ csrf_token() }}">
 
-        <title>{{ config('app.name', 'Laravel') }}</title>
+        <title>{{ config('app.name', 'StandardsPress') }}</title>
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">
@@ -14,21 +15,13 @@
         <!-- Scripts -->
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
-<<<<<<< HEAD
     <body class="font-sans antialiased" @auth data-role="{{ auth()->user()->role->value }}" @endauth>
-=======
-    <body class="font-sans antialiased">
->>>>>>> 10512e358612a44576a5f325a7b49259e7b12f1c
         <div class="min-h-screen bg-gray-100">
             @include('layouts.navigation')
 
             <!-- Page Heading -->
             @isset($header)
-<<<<<<< HEAD
                 <header class="role-header bg-white shadow">
-=======
-                <header class="bg-white shadow">
->>>>>>> 10512e358612a44576a5f325a7b49259e7b12f1c
                     <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
                         {{ $header }}
                     </div>
